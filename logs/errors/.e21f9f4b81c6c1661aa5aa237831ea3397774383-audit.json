@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "D:\\SimplePOS\\New folder\\node-boilerplate\\logs\\errors\\.e21f9f4b81c6c1661aa5aa237831ea3397774383-audit.json",
+    "files": [
+        {
+            "date": 1760002735029,
+            "name": "D:\\SimplePOS\\New folder\\node-boilerplate\\logs\\errors\\nme-2025-09-10-15-error.log",
+            "hash": "758f4242ff18f9d85a73751f72e937d8a7efa5c960dcb434da66530751e74e58"
+        }
+    ],
+    "hashType": "sha256"
+}

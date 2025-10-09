@@ -1,0 +1,126 @@
+{
+  message: 'Database is connected succesfully',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:38:54.366Z'
+}
+{
+  message: 'Example app listening on port 5000',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:38:54.377Z'
+}
+{
+  message: 'Database is connected succesfully',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:38:57.672Z'
+}
+{
+  message: 'Example app listening on port 5000',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:38:57.678Z'
+}
+{
+  message: 'Database is connected succesfully',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:39:04.536Z'
+}
+{
+  message: 'Example app listening on port 5000',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:39:04.543Z'
+}
+{
+  message: 'Database is connected succesfully',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:39:42.373Z'
+}
+{
+  message: 'Example app listening on port 5000',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:39:42.383Z'
+}
+{
+  message: 'GET / 304 - - 3.592 ms -',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:39:44.339Z'
+}
+{
+  message: 'GET /?error 200 12 - 0.828 ms -',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:39:47.567Z'
+}
+Thu Oct 09 2025 15:41} [Nodeboilerplate!] info: Database is connected succesfully
+Thu Oct 09 2025 15:41} [Nodeboilerplate!] info: Example app listening on port 5000
+Thu Oct 09 2025 15:41} [Nodeboilerplate!] info: Database is connected succesfully
+Thu Oct 09 2025 15:41} [Nodeboilerplate!] info: Example app listening on port 5000
+Thu Oct 09 2025 15:41} [Nodeboilerplate!] info: GET /?error 304 - - 3.224 ms -
+Thu Oct 09 2025 15:41} [Nodeboilerplate!] info: GET / 304 - - 0.532 ms -
+{
+  message: 'Database is connected succesfully',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:41:44.630Z'
+}
+{
+  message: 'Example app listening on port 5000',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:41:44.636Z'
+}
+{
+  message: 'GET / 304 - - 2.020 ms -',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:41:45.508Z'
+}
+{
+  message: 'Database is connected succesfully',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:42:26.970Z'
+}
+{
+  message: 'Example app listening on port 5000',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:42:26.977Z'
+}
+{
+  message: 'GET / 304 - - 2.774 ms -',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:42:44.824Z'
+}
+{
+  message: 'GET / 304 - - 0.349 ms -',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: '2025-10-09T09:42:49.337Z'
+}
+{
+  message: 'Database is connected succesfully',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: 'Thu Oct 09 2025 3:43:56 PM'
+}
+{
+  message: 'Example app listening on port 5000',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: 'Thu Oct 09 2025 3:43:56 PM'
+}
+{
+  message: 'GET / 304 - - 4.114 ms -',
+  level: 'info',
+  label: 'Nodeboilerplate!',
+  timestamp: 'Thu Oct 09 2025 3:44:01 PM'
+}
