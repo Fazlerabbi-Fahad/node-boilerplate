@@ -1,0 +1,6 @@
+{
+  level: 'error',
+  message: 'Failer to connect database',
+  label: 'Nodeboilerplate!',
+  timestamp: 'Sun Oct 12 2025 2:40:50 PM'
+}
